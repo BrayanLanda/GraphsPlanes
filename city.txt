@@ -38,7 +38,6 @@ M,CM,190,TwoWay
 N,BN,220,TwoWay
 N,BW,380,TwoWay
 N,CL,450,TwoWay
-Taller 5 - Archivos Planos y Grafos
 O,V,80,TwoWay
 O,BY,360,TwoWay
 P,BD,280,TwoWay

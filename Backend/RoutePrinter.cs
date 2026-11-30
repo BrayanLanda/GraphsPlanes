@@ -1,5 +1,4 @@
 using System.Text;
-
 namespace Backend;
 
 public static class RoutePrinter

@@ -17,7 +17,6 @@ AQ,Delivery,6
 BE,Pickup,7
 BN,Delivery,7
 BU,Pickup,8
-Taller 5 - Archivos Planos y Grafos
 AR,Delivery,8
 AQ,Pickup,9
 CP,Delivery,9
